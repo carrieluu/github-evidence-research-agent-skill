@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Evidence Research"
+  short_description: "检索 GitHub 代码、README 与 Issue，并形成可追溯证据结论"
+  default_prompt: "使用 $github-evidence-research 检索相关 GitHub 代码、README 和 Issue，并汇总成有来源边界的支撑性数据与观点。"
